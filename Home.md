@@ -6,7 +6,7 @@ Darren:  He is still working on the sprite mechanics. Some of the things that st
 
 Steve: I am now working on trying to get the new file "scroll_map.asm" working in the project. This will be a full functional 4 way scrolling map (extracted from Codebase64.org). The goal is to get our own map working in CharPad or one of the built in map editors within CBM Prg Studio (is there one?). Further down the road, I am still desiring to convert our 2x2 tile map into a 4x4 tile map.
 
-I have listed the other contributors below and will add their updates as the responsibilities become available.
+I have listed the other contributors below and will add their updates as their responsibilities become available.
 
 OldSkoolCoder - pending 
 Ken Jennings - Let me know what you want to work on.
